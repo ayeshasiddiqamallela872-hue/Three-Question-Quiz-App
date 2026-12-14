@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Three Question Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="quiz-container">
+        <h1>🧠 Quick Quiz</h1>
+        <p id="question-number">Question 1 of 3</p>
+
+        <h2 id="question">Loading question...</h2>
+
+        <div id="answer-buttons" class="answer-buttons"></div>
+
+        <p id="feedback"></p>
+
+        <button id="next-btn" hidden>Next Question</button>
+
+        <div id="result" hidden>
+            <h2>Quiz Completed!</h2>
+            <h1 id="final-score"></h1>
+            <p id="result-message"></p>
+            <button type="button" onclick="restartQuiz()">Restart Quiz</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
